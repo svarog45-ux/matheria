@@ -1,0 +1,1 @@
+Servir le dossier via HTTPS ou localhost pour la PWA. Exporter les profils avant mise à jour. Scripts classiques ordonnés, dépendances globales conservées.
