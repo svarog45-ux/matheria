@@ -1,5 +1,5 @@
 // Standalone deployment: only the four files at the root are required.
-const CACHE='matheria-1.2.7.5';
+const CACHE='matheria-1.2.7.6';
 const BASE=new URL('./',self.location.href);
 const INDEX=new URL('index.html',BASE).href;
 const ASSETS=['index.html','manifest.json','icon.svg'].map(p=>new URL(p,BASE).href);
