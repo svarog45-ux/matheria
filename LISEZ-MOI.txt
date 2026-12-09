@@ -1,1 +1,10 @@
-Servir le dossier via HTTPS ou localhost pour la PWA. Exporter les profils avant mise à jour. Scripts classiques ordonnés, dépendances globales conservées.
+MATHÉRIA V1.3 — PREMIÈRE REFONTE PÉDAGOGIQUE
+1. Avant mise à jour, sélectionne Exporter profils depuis ton jeu actuel. Garde le JSON.
+2. Pour GitHub Pages : décompresse le ZIP GitHub et remplace les quatre fichiers index.html, sw.js, manifest.json, icon.svg à la racine du dépôt. Ne change pas l'adresse de publication (sinon les données locales ne suivent pas). Attends que GitHub Pages termine.
+3. Ouvre https://svarog45-ux.github.io/matheria/?v=1.3 dans Chrome. Vérifie que le jeu affiche V1.3. N'efface pas les données du site. Relance le navigateur ou la PWA si l'ancienne version reste en cache.
+4. Profils de test facultatifs : importe le JSON TEST V1.3 CP et CM2, mode Conserver les deux. Ce sont des profils techniques disposant de ressources fictives, pas les profils réels des enfants.
+5. Suivi parental : bouton direct sur sélection des profils et carte du monde. Période pédagogique sélectionnable dans le suivi ou École > Atelier. École > Parcours conserve le repérage V1.2.9 ; École > Atelier donne accès au nouveau moteur.
+6. Supprimer un profil : sélectionne le bon prénom, exporte d'abord si nécessaire, et confirme deux fois. Une copie volontaire peut servir à restaurer les données. Ne teste pas sur le profil d'un enfant.
+7. Coopération : sélectionne deux profils, puis aventure/mini-boss. Les enfants alternent sur le même appareil, pas en ligne.
+8. Le fichier HTML autonome sert au dépannage ; en Android ouvre de préférence l'adresse HTTPS pour que la PWA et les sauvegardes fonctionnent.
+Voir TESTS.md, FEUILLE-DE-ROUTE.md et AUDIT-PEDAGOGIQUE.md pour limites, contrôles et plan.
